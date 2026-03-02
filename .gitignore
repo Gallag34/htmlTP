@@ -1,0 +1,7 @@
+build/*
+build
+external/*
+tests/*
+*.txt
+compile_commands.json
+.cashe/
